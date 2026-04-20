@@ -13,16 +13,29 @@ public class AbacatePayClientFactory {
 
     private static final ObjectMapper MAPPER = new ObjectMapper();
 
+    static {
+        MAPPER.registerModule(new JavaTimeModule());
+    }
+
     public static AbacatePayClient create(
             String baseUrl, RequestInterceptor requestInterceptor
     ) {
-        MAPPER.registerModule(new JavaTimeModule());
+        return createClient(AbacatePayClient.class, baseUrl, requestInterceptor);
+    }
 
+    /**
+     * Cria um cliente Feign tipado para a API informada (v1, v2, etc.).
+     */
+    public static <T> T createClient(
+            Class<T> apiType,
+            String baseUrl,
+            RequestInterceptor requestInterceptor
+    ) {
         return Feign.builder()
                 .decoder(new JacksonDecoder(MAPPER))
                 .encoder(new JacksonEncoder(MAPPER))
                 .errorDecoder(new CustomExceptionDecoder())
                 .requestInterceptor(requestInterceptor)
-                .target(AbacatePayClient.class, baseUrl);
+                .target(apiType, baseUrl);
     }
 }

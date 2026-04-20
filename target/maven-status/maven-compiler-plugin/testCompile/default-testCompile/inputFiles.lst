@@ -1,0 +1,13 @@
+/work/src/test/java/com/abacatepay/model/billing/BillingTest.java
+/work/src/test/java/com/abacatepay/model/billing/BillingStatusTest.java
+/work/src/test/java/com/abacatepay/model/billing/CreateBillingProductTest.java
+/work/src/test/java/com/abacatepay/model/billing/BillingKindTest.java
+/work/src/test/java/com/abacatepay/model/billing/CreateBillingResponseTest.java
+/work/src/test/java/com/abacatepay/AbacatePayV2Test.java
+/work/src/test/java/com/abacatepay/clients/exceptions/handlers/CustomExceptionDecoderTest.java
+/work/src/test/java/com/abacatepay/clients/exceptions/handlers/ApiExceptionModelTest.java
+/work/src/test/java/com/abacatepay/model/billing/CreateBillingDataTest.java
+/work/src/test/java/com/abacatepay/AbacatePayTest.java
+/work/src/test/java/com/abacatepay/model/billing/CustomerMetadataTest.java
+/work/src/test/java/com/abacatepay/model/billing/ListBillingResponseTest.java
+/work/src/test/java/com/abacatepay/model/billing/BillingMethodTest.java

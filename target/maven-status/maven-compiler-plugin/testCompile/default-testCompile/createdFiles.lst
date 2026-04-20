@@ -1,0 +1,13 @@
+com/abacatepay/model/billing/CreateBillingDataTest.class
+com/abacatepay/model/billing/BillingStatusTest.class
+com/abacatepay/model/billing/BillingMethodTest.class
+com/abacatepay/clients/exceptions/handlers/CustomExceptionDecoderTest.class
+com/abacatepay/model/billing/BillingTest.class
+com/abacatepay/model/billing/ListBillingResponseTest.class
+com/abacatepay/model/billing/BillingKindTest.class
+com/abacatepay/model/billing/CreateBillingProductTest.class
+com/abacatepay/model/billing/CreateBillingResponseTest.class
+com/abacatepay/model/billing/CustomerMetadataTest.class
+com/abacatepay/AbacatePayV2Test.class
+com/abacatepay/clients/exceptions/handlers/ApiExceptionModelTest.class
+com/abacatepay/AbacatePayTest.class
